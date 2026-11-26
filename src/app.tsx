@@ -1,9 +1,6 @@
-import DataTable from "./data-table";
+import FileExplorer from "./file-explorer";
+import { data } from "./data/files-data";
 
 export default function App() {
-  return (
-    <div>
-      <DataTable />
-    </div>
-  );
+  return <FileExplorer data={data} />;
 }
